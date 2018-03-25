@@ -4,6 +4,7 @@ Create a Leo document/outline, add Mermaid markup to the content of an item, usi
 
 <img src="https://kaleguy.github.io/leovue/screencasts/mermaid-screen1.png" style="max-width:100%;">
 <br>
+<br>
 Open the created .leo file, your diagram will be displayed in the content area:
 <img src="https://kaleguy.github.io/leovue/screencasts/mermaid-screen2.png" style="max-width:100%;">
 
