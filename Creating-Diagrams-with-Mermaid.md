@@ -1,6 +1,7 @@
 Leo Vue makes it possible to create and display a Mermaid diagram using the [Leo Outlining Editor](leoeditor.com).
 
 Create a Leo document/outline, add Mermaid markup to the content of an item, using a Vue component:
+
 <img src="https://kaleguy.github.io/leovue/screencasts/mermaid-screen1.png" style="max-width:100%;">
 
 Open the created .leo file, your diagram will be displayed in the content area:
